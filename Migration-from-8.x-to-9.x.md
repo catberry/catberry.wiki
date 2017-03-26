@@ -8,7 +8,7 @@ Using Catberry 8.x you probably had a script tag like this:
 
 Since Catberry 9 there are 2 JavaScript bundle files, so you have to change it to:
 
-```
+```html
 <script src="/public/externals.js"></script>
 <script src="/public/app.js"></script>
 ```
