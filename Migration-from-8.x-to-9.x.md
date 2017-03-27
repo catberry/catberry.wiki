@@ -21,6 +21,10 @@ Now it's possible to register `handlebars`, `pug` and `dust` at the same time an
 
 But this change introduced some new methods that have to be implemented by template providers. The official supported template providers have been updated already and would not cause any problem but if you're using your own or 3rd party one, you have to update the interface adding methods from this spec https://github.com/catberry/catberry/issues/245
 
+# Removed `sendBroadcastAction` from the context object
+
+This method is considered to be unsafe and was introduced when there was no store dependency feature. Please use either `setDependency` or `sendAction` methods instead.
+
 # Node < 6.10 is not supported anymore
 
 Due to focusing on the new ES2015 syntax we gradually drop support for Node versions that don't support certain features.
